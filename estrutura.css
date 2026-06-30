@@ -1,0 +1,200 @@
+:root {
+  --bg: #060816;
+  --panel: #111827;
+  --panel-2: #1f2937;
+  --text: #f9fafb;
+  --muted: #cbd5e1;
+  --accent: #38bdf8;
+  --border: #334155;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, var(--bg), #111827);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.topo {
+  padding: 40px 0 24px;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid var(--border);
+}
+
+.topo h1 {
+  margin-bottom: 8px;
+  font-size: 2rem;
+}
+
+.topo p {
+  color: var(--muted);
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text);
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+}
+
+nav a.ativo {
+  background: linear-gradient(135deg, var(--accent), #818cf8);
+}
+
+main {
+  padding: 24px 0 40px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.card h2,
+.card h3,
+.card h4 {
+  margin-top: 0;
+}
+
+.card p,
+.card li,
+.card label {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.categoria {
+  margin-bottom: 28px;
+}
+
+.categoria h2 {
+  margin-bottom: 16px;
+}
+
+.exercise-card {
+  border-left: 4px solid var(--accent);
+}
+
+.field-group {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.field-group label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+
+.field-group input,
+.field-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--panel-2);
+  color: var(--text);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.btn {
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-exec {
+  background: linear-gradient(135deg, var(--accent), #818cf8);
+  color: #020617;
+}
+
+.btn-understand {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.result-box,
+.understand-box {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: rgba(0,0,0,0.2);
+  padding: 14px;
+  border-radius: 10px;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+}
+
+code {
+  color: #7dd3fc;
+}
+
+.intro-card {
+  margin-bottom: 24px;
+}
+
+.botaoexercicio {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--panel-2); 
+  color: var(--text); 
+  text-decoration: none; 
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  border: 1px solid var(--accent); /* Borda com a cor de destaque do seu site */
+  border-radius: 999px; /* Cantos arredondados igual aos seus botões .btn e nav a */
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.15); /* Brilho leve azul */
+}
+
+.botaoexercicio:hover {
+  background: linear-gradient(135deg, var(--accent), #818cf8); /* Efeito gradiente do seu site */
+  color: #020617; /* Texto escuro para dar contraste no fundo claro */
+  transform: translateY(-2px); 
+  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.3); /* Aumenta o brilho no hover */
+}

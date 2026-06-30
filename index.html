@@ -1,0 +1,632 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHP - Apostila</title>
+  <link rel="stylesheet" href="estrutura.css" />
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <h1>Vamos aprender PHP</h1>
+      <p>Bora aprender PHP de forma mais lúdica e organizada.</p>
+      <a href="exercicios.html" class="botaoexercicio">Clique aqui para ver os exercicios + explicação</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Introdução</h2>
+      <p>PHP é uma linguagem de programação usada para desenvolver sites e sistemas web. Ela executa o código no servidor e envia apenas o resultado para o navegador.</p>
+      <p>Com ela, é possível criar páginas dinâmicas, formularários, autenticação, consultas a bancos e muito mais.</p>
+      <pre><code>&lt;?php
+
+echo "Olá, Mundo!";
+
+?&gt;</code></pre>
+      <p>Este exemplo mostra uma mensagem simples na tela usando o comando <code>echo</code>.</p>
+    </section>
+
+    <section class="card">
+      <h2>História</h2>
+      <p>O PHP foi criado em 1994 por Rasmus Lerdorf. No começo, era um conjunto de scripts utilizados para acompanhar visitantes de um site pessoal.</p>
+      <p>Com o tempo, a linguagem evoluiu e passou a ser uma das ferramentas mais populares para desenvolvimento web.</p>
+      <pre><code>&lt;?php
+
+echo "PHP surgiu em 1994.";
+
+?&gt;</code></pre>
+      <p>O exemplo mostra como uma frase simples pode ser exibida na tela.</p>
+    </section>
+
+    <section class="card">
+      <h2>Instalação</h2>
+      <p>Para trabalhar com PHP, é necessário ter um ambiente preparado. Ferramentas como XAMPP, WAMP e Laragon facilitam bastante esse processo.</p>
+      <p>Depois da instalação, você consegue criar arquivos PHP e executá-los localmente para testar o código.</p>
+      <pre><code>&lt;?php
+
+phpinfo();
+
+?&gt;</code></pre>
+      <p>Esse comando mostra as configurações da instalação do PHP em seu ambiente.</p>
+    </section>
+
+    <section class="card">
+      <h2>Comentários</h2>
+      <p>Comentários servem para explicar trechos do código sem afetarem a execução. Eles ajudam outros programadores e também o próprio autor a entender a lógica.</p>
+      <p>Em PHP, você pode usar comentários de uma linha ou de várias linhas.</p>
+      <pre><code>&lt;?php
+
+// Comentário de uma linha
+
+/*
+Comentário
+multilinha
+*/
+
+?&gt;</code></pre>
+      <p>O exemplo mostra duas formas de comentar o código.</p>
+    </section>
+
+    <section class="card">
+      <h2>Variáveis</h2>
+      <p>Variáveis servem para armazenar informações como nomes, números, textos e valores lógicos. Em PHP, todas as variáveis começam com o símbolo <code>$</code>.</p>
+      <p>Elas facilitam o armazenamento e a manipulação de dados ao longo do programa.</p>
+      <pre><code>&lt;?php
+
+$nome = "João";
+
+echo $nome;
+
+?&gt;</code></pre>
+      <p>O exemplo armazena um nome em uma variável e exibe o valor na tela.</p>
+    </section>
+
+    <section class="card">
+      <h2>Escopo</h2>
+      <p>O escopo define onde uma variável pode ser acessada dentro do código. Em PHP, existem variáveis locais, globais e estáticas.</p>
+      <p>Entender o escopo ajuda a evitar erros e a organizar melhor o programa.</p>
+      <pre><code>&lt;?php
+
+$valor = 10;
+
+function mostrar() {
+    global $valor;
+    echo $valor;
+}
+
+mostrar();
+
+?&gt;</code></pre>
+      <p>O exemplo usa a palavra-chave <code>global</code> para acessar uma variável fora da função.</p>
+    </section>
+
+    <section class="card">
+      <h2>Echo</h2>
+      <p><code>echo</code> é uma forma de exibir dados na tela. Ele pode mostrar textos, números e até o resultado de expressões.</p>
+      <p>É uma das instruções mais comuns no início do aprendizado em PHP.</p>
+      <pre><code>&lt;?php
+
+echo "Aprendendo PHP";
+
+?&gt;</code></pre>
+      <p>O exemplo mostra uma mensagem simples usando <code>echo</code>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Print</h2>
+      <p><code>print</code> também é usado para exibir informações. Sua diferença para <code>echo</code> é pequena, mas ele retorna sempre um valor.</p>
+      <p>Em muitos casos, <code>echo</code> é preferido por ser mais direto e flexível.</p>
+      <pre><code>&lt;?php
+
+print "Olá!";
+
+?&gt;</code></pre>
+      <p>O exemplo mostra como exibir um texto com <code>print</code>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Tipos</h2>
+      <p>PHP trabalha com vários tipos de dados, como strings, inteiros, floats, booleanos e arrays.</p>
+      <p>Conhecer os tipos ajuda a escolher a melhor forma de armazenar e manipular as informações.</p>
+      <pre><code>&lt;?php
+
+$texto = "PHP";
+$numero = 10;
+$verdadeiro = true;
+
+?&gt;</code></pre>
+      <p>O exemplo mostra três tipos diferentes de dados em uma mesma página.</p>
+    </section>
+
+    <section class="card">
+      <h2>Strings</h2>
+      <p>Strings são sequências de caracteres, como palavras e frases. Elas podem ser concatenadas, comparadas e modificadas.</p>
+      <p>Operações com strings são muito comuns em aplicações web.</p>
+      <pre><code>&lt;?php
+
+$nome = "Ana";
+$saudacao = "Olá, " . $nome;
+
+echo $saudacao;
+
+?&gt;</code></pre>
+      <p>O exemplo junta duas strings usando o operador de concatenação.</p>
+    </section>
+
+    <section class="card">
+      <h2>Numbers</h2>
+      <p>Numbers representam valores numéricos. Eles podem ser inteiros, decimais ou até resultados de operações matemáticas.</p>
+      <p>Esses valores são usados em cálculos de média, preço, idade e muito mais.</p>
+      <pre><code>&lt;?php
+
+$idade = 25;
+$altura = 1.75;
+
+echo $idade;
+
+?&gt;</code></pre>
+      <p>O exemplo mostra um número inteiro e um número decimal.</p>
+    </section>
+
+    <section class="card">
+      <h2>Casting</h2>
+      <p>Casting é a conversão de um tipo de dado para outro. Em PHP, isso pode ser feito de forma explícita quando necessário.</p>
+      <p>Essa técnica é útil para adaptar valores antes de processá-los.</p>
+      <pre><code>&lt;?php
+
+$valor = "10";
+$numero = (int) $valor;
+
+echo $numero;
+
+?&gt;</code></pre>
+      <p>O exemplo converte uma string em número inteiro.</p>
+    </section>
+
+    <section class="card">
+      <h2>Math</h2>
+      <p>A biblioteca matemática do PHP oferece funções para calcular potência, raiz, arredondamento e outras operações.</p>
+      <p>Essas funções tornam os cálculos mais rápidos e práticos.</p>
+      <pre><code>&lt;?php
+
+$raiz = sqrt(16);
+
+echo $raiz;
+
+?&gt;</code></pre>
+      <p>O exemplo calcula a raiz quadrada de um número.</p>
+    </section>
+
+    <section class="card">
+      <h2>Constantes</h2>
+      <p>Constantes representam valores que não mudam durante a execução do programa. Elas são definidas uma vez e usadas depois.</p>
+      <p>Esse recurso é útil para guardar informações fixas, como limites e mensagens.</p>
+      <pre><code>&lt;?php
+
+define("PI", 3.14);
+
+echo PI;
+
+?&gt;</code></pre>
+      <p>O exemplo define uma constante chamada <code>PI</code> e a exibe.</p>
+    </section>
+
+    <section class="card">
+      <h2>Operadores</h2>
+      <p>Operadores realizam ações com valores, como somar, comparar e verificar condições. Eles são fundamentais para a lógica do programa.</p>
+      <p>PHP possui operadores aritméticos, de comparação e lógicos.</p>
+      <pre><code>&lt;?php
+
+$a = 5;
+$b = 3;
+
+$somar = $a + $b;
+
+echo $somar;
+
+?&gt;</code></pre>
+      <p>O exemplo mostra a soma de dois números usando um operador aritmético.</p>
+    </section>
+
+    <section class="card">
+      <h2>Condicionais</h2>
+      <p>Condicionais permitem tomar decisões com base em uma condição. Com <code>if</code> e <code>else</code>, o programa escolhe caminhos diferentes.</p>
+      <p>Essa estrutura é muito usada para validar entradas e controlar o fluxo.</p>
+      <pre><code>&lt;?php
+
+$idade = 18;
+
+if ($idade >= 18) {
+    echo "Maior de idade";
+} else {
+    echo "Menor de idade";
+}
+
+?&gt;</code></pre>
+      <p>O exemplo verifica se a pessoa é maior de idade.</p>
+    </section>
+
+    <section class="card">
+      <h2>Switch</h2>
+      <p><code>switch</code> é usado quando você precisa testar uma variável em vários casos diferentes. Ele deixa o código mais organizado do que várias condições <code>if</code>.</p>
+      <p>É bastante útil para menus, categorias e decisões com muitos ramos.</p>
+      <pre><code>&lt;?php
+
+$opcao = 2;
+
+switch ($opcao) {
+    case 1:
+        echo "Um";
+        break;
+    case 2:
+        echo "Dois";
+        break;
+}
+
+?&gt;</code></pre>
+      <p>O exemplo escolhe uma saída diferente dependendo do valor da variável.</p>
+    </section>
+
+    <section class="card">
+      <h2>Loops</h2>
+      <p>Loops repetem um bloco de código várias vezes. Eles servem para percorrer listas, gerar números e automatizar tarefas repetitivas.</p>
+      <p>Os mais usados são <code>for</code>, <code>while</code> e <code>foreach</code>.</p>
+      <pre><code>&lt;?php
+
+for ($i = 1; $i <= 3; $i++) {
+    echo $i . "<br>";
+}
+
+?&gt;</code></pre>
+      <p>O exemplo repete a ação três vezes com o valor de <code>$i</code>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Funções</h2>
+      <p>Funções agrupam trechos de código que realizam uma tarefa específica. Elas deixam o programa mais organizado e evitam repetições.</p>
+      <p>Você pode criar funções próprias e também usar funções prontas do PHP.</p>
+      <pre><code>&lt;?php
+
+function saudacao() {
+    echo "Olá!";
+}
+
+saudacao();
+
+?&gt;</code></pre>
+      <p>O exemplo define uma função e a chama logo em seguida.</p>
+    </section>
+
+    <section class="card">
+      <h2>Arrays</h2>
+      <p>Arrays são estruturas que guardam vários valores em uma única variável. Eles são usados para listas, cadastros, contagens e coleções de dados.</p>
+      <p>Em PHP, você pode criar arrays indexados ou associativos.</p>
+      <pre><code>&lt;?php
+
+$frutas = ["maçã", "banana", "uva"];
+
+echo $frutas[0];
+
+?&gt;</code></pre>
+      <p>O exemplo mostra o primeiro valor do array.</p>
+    </section>
+
+    <section class="card">
+      <h2>Formulários</h2>
+      <p>Formulários permitem que o usuário envie dados para o servidor. Com PHP, esses dados podem ser capturados e processados.</p>
+      <p>Os dados normalmente chegam por <code>GET</code> ou <code>POST</code>.</p>
+      <pre><code>&lt;form method="post" action="processa.php"&gt;
+    &lt;input type="text" name="nome"&gt;
+    &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+      <p>O exemplo mostra um formulário simples com um campo de nome.</p>
+    </section>
+
+    <section class="card">
+      <h2>Superglobais</h2>
+      <p>As superglobais são variáveis internas do PHP, disponíveis em qualquer parte do script. Entre elas estão <code>$_GET</code>, <code>$_POST</code> e <code>$_SERVER</code>.</p>
+      <p>Elas são muito úteis para capturar dados enviados pelo usuário e obter informações do ambiente.</p>
+      <pre><code>&lt;?php
+
+echo $_SERVER['PHP_SELF'];
+
+?&gt;</code></pre>
+      <p>O exemplo mostra uma informação do servidor usando uma superglobal.</p>
+    </section>
+
+    <section class="card">
+      <h2>Regex</h2>
+      <p>Regex é uma forma de trabalhar com padrões de texto. Ela permite encontrar, validar e substituir partes de uma string com precisão.</p>
+      <p>É muito usada em validações e busca de dados.</p>
+      <pre><code>&lt;?php
+
+$texto = "PHP";
+
+if (preg_match('/^[A-Za-z]+$/', $texto)) {
+    echo "Só contém letras";
+}
+
+?&gt;</code></pre>
+      <p>O exemplo verifica se a string contém apenas letras.</p>
+    </section>
+
+    <section class="card">
+      <h2>Data</h2>
+      <p>PHP possui funções para trabalhar com datas e horas, como mostrar o dia atual ou formatar uma data.</p>
+      <p>Essas funções são importantes em sistemas de cadastro, relatórios e lembretes.</p>
+      <pre><code>&lt;?php
+
+echo date("d/m/Y");
+
+?&gt;</code></pre>
+      <p>O exemplo exibe a data atual no formato dia/mês/ano.</p>
+    </section>
+
+    <section class="card">
+      <h2>Arquivos</h2>
+      <p>PHP também pode ler e escrever arquivos. Isso é útil para salvar dados, criar logs e carregar conteúdo externo.</p>
+      <p>Operações com arquivos ajudam a construir aplicações mais completas.</p>
+      <pre><code>&lt;?php
+
+$arquivo = fopen("dados.txt", "w");
+fwrite($arquivo, "Olá");
+fclose($arquivo);
+
+?&gt;</code></pre>
+      <p>O exemplo cria um arquivo e escreve um texto nele.</p>
+    </section>
+
+    <section class="card">
+      <h2>Cookies</h2>
+      <p>Cookies são pequenos arquivos salvos no navegador do usuário. Eles servem para guardar preferências e informações simples.</p>
+      <p>São muito usados para lembrar configurações e manter a experiência do usuário.</p>
+      <pre><code>&lt;?php
+
+setcookie("nome", "João", time() + 3600);
+
+echo "Cookie criado";
+
+?&gt;</code></pre>
+      <p>O exemplo cria um cookie com duração de uma hora.</p>
+    </section>
+
+    <section class="card">
+      <h2>Sessões</h2>
+      <p>Sessões armazenam dados durante a navegação do usuário. Elas são úteis para manter login, carrinho e preferências ao longo do site.</p>
+      <p>Ao contrário dos cookies, as sessões ficam salvas no servidor.</p>
+      <pre><code>&lt;?php
+
+session_start();
+$_SESSION["usuario"] = "Maria";
+
+echo $_SESSION["usuario"];
+
+?&gt;</code></pre>
+      <p>O exemplo inicia uma sessão e armazena um valor nela.</p>
+    </section>
+
+    <section class="card">
+      <h2>Filtros</h2>
+      <p>Filtros permitem validar e limpar dados enviados pelo usuário. Isso é essencial para evitar entradas indevidas e erros no sistema.</p>
+      <p>O PHP oferece funções como <code>filter_var</code> para essa tarefa.</p>
+      <pre><code>&lt;?php
+
+$email = "teste@email.com";
+
+if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    echo "E-mail válido";
+}
+
+?&gt;</code></pre>
+      <p>O exemplo valida um endereço de e-mail.</p>
+    </section>
+
+    <section class="card">
+      <h2>JSON</h2>
+      <p>JSON é um formato leve para trocar dados entre sistemas. Em PHP, você pode transformar arrays em JSON e vice-versa.</p>
+      <p>Esse formato é muito usado em APIs e integrações web.</p>
+      <pre><code>&lt;?php
+
+$dados = ["nome" => "João"];
+
+echo json_encode($dados);
+
+?&gt;</code></pre>
+      <p>O exemplo transforma um array em texto JSON.</p>
+    </section>
+
+    <section class="card">
+      <h2>Exceções</h2>
+      <p>Exceções são usados para tratar erros de forma organizada. Com <code>try</code> e <code>catch</code>, você evita que o programa pare de forma inesperada.</p>
+      <p>Essa abordagem melhora a robustez do código.</p>
+      <pre><code>&lt;?php
+
+try {
+    throw new Exception("Erro");
+} catch (Exception $e) {
+    echo $e->getMessage();
+}
+
+?&gt;</code></pre>
+      <p>O exemplo captura um erro e mostra a mensagem relacionada.</p>
+    </section>
+
+    <section class="card">
+      <h2>Classes</h2>
+      <p>Classes são modelos para criar objetos. Elas agrupam dados e comportamentos em uma estrutura organizada.</p>
+      <p>Esse conceito é base da programação orientada a objetos.</p>
+      <pre><code>&lt;?php
+
+class Carro {
+    public $marca;
+}
+
+$carro = new Carro();
+$carro->marca = "Toyota";
+
+echo $carro->marca;
+
+?&gt;</code></pre>
+      <p>O exemplo cria uma classe simples e instancia um objeto.</p>
+    </section>
+
+    <section class="card">
+      <h2>Objetos</h2>
+      <p>Objetos são instâncias de classes. Eles guardam valores e permitem acessar os comportamentos definidos dentro da classe.</p>
+      <p>Esse modelo organiza melhor o código em projetos maiores.</p>
+      <pre><code>&lt;?php
+
+class Pessoa {
+    public $nome;
+}
+
+$pessoa = new Pessoa();
+$pessoa->nome = "Maria";
+
+echo $pessoa->nome;
+
+?&gt;</code></pre>
+      <p>O exemplo cria um objeto e usa uma propriedade para armazenar um valor.</p>
+    </section>
+
+    <section class="card">
+      <h2>Construtor</h2>
+      <p>O construtor é um método especial executado automaticamente ao criar um objeto. Ele ajuda a inicializar valores logo no início.</p>
+      <p>Esse recurso deixa a criação de objetos mais prática.</p>
+      <pre><code>&lt;?php
+
+class Produto {
+    public function __construct() {
+        echo "Objeto criado";
+    }
+}
+
+new Produto();
+
+?&gt;</code></pre>
+      <p>O exemplo usa o construtor para exibir uma mensagem ao criar o objeto.</p>
+    </section>
+
+    <section class="card">
+      <h2>Destrutor</h2>
+      <p>O destrutor é chamado quando o objeto deixa de existir. Ele pode ser utilizado para liberar recursos ou encerrar ações.</p>
+      <p>Embora menos usado do que o construtor, ele ajuda em alguns cenários.</p>
+      <pre><code>&lt;?php
+
+class Arquivo {
+    public function __destruct() {
+        echo "Objeto destruído";
+    }
+}
+
+$arquivo = new Arquivo();
+
+?&gt;</code></pre>
+      <p>O exemplo mostra como um destrutor pode executar uma ação ao final da vida do objeto.</p>
+    </section>
+
+    <section class="card">
+      <h2>Encapsulamento</h2>
+      <p>Encapsulamento é o controle de acesso aos dados de um objeto. Ele protege informações e evita alterações indevidas.</p>
+      <p>Com ele, o código fica mais seguro e organizado.</p>
+      <pre><code>&lt;?php
+
+class Conta {
+    private $saldo = 100;
+
+    public function mostrarSaldo() {
+        return $this->saldo;
+    }
+}
+
+$conta = new Conta();
+echo $conta->mostrarSaldo();
+
+?&gt;</code></pre>
+      <p>O exemplo mostra um atributo privado acessado somente por um método público.</p>
+    </section>
+
+    <section class="card">
+      <h2>Herança</h2>
+      <p>Herança permite que uma classe receba características de outra classe. Assim, é possível reaproveitar código e criar hierarquias.</p>
+      <p>Ela é muito usada para organizar sistemas maiores.</p>
+      <pre><code>&lt;?php
+
+class Animal {
+    public function falar() {
+        echo "Som";
+    }
+}
+
+class Cachorro extends Animal {}
+
+$cachorro = new Cachorro();
+$cachorro->falar();
+
+?&gt;</code></pre>
+      <p>O exemplo mostra uma classe filha herdando um comportamento da classe pai.</p>
+    </section>
+
+    <section class="card">
+      <h2>Polimorfismo</h2>
+      <p>Polimorfismo permite que diferentes objetos respondam ao mesmo método de formas diferentes. Isso torna o código mais flexível.</p>
+      <p>É um conceito importante em projetos orientados a objetos.</p>
+      <pre><code>&lt;?php
+
+class Animal {
+    public function falar() {
+        echo "Som";
+    }
+}
+
+class Gato extends Animal {
+    public function falar() {
+        echo "Miau";
+    }
+}
+
+$gato = new Gato();
+$gato->falar();
+
+?&gt;</code></pre>
+      <p>O exemplo sobrescreve um método para dar um comportamento específico à classe filha.</p>
+    </section>
+
+    <section class="card">
+      <h2>Constantes Mágicas</h2>
+      <p>Constantes mágicas fornecem informações úteis sobre o código em tempo de execução, como o nome da classe ou do arquivo atual.</p>
+      <p>Elas ajudam em depuração e em desenvolvimento de aplicações mais dinâmicas.</p>
+      <pre><code>&lt;?php
+
+echo __FILE__;
+
+?&gt;</code></pre>
+      <p>O exemplo exibe o caminho do arquivo atual.</p>
+    </section>
+
+    <section class="card">
+      <h2>Classes Abstratas</h2>
+      <p>Classes abstratas servem como modelos para outras classes. Elas não podem ser instanciadas diretamente e geralmente definem métodos que devem ser implementados.</p>
+      <p>Esse recurso ajuda a estruturar hierarquias mais bem definidas.</p>
+      <pre><code>&lt;?php
+
+abstract class Forma {
+    abstract public function area();
+}
+
+class Retangulo extends Forma {
+    public function area() {
+        return 10;
+    }
+}
+
+?&gt;</code></pre>
+      <p>O exemplo mostra uma classe abstrata e uma implementação concreta.</p>
+    </section>
+  </main>
+
+  <script src="acao.js"></script>
+</body>
+</html>
